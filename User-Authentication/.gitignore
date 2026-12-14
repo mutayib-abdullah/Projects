@@ -1,0 +1,5 @@
+*.exe
+auth-v2.db
+auth-v2.db.tmp
+auth-v2.db.lock
+loginData.txt
